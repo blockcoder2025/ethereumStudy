@@ -5,7 +5,7 @@ contract HelloWorld {
     string public greeting;
     
     constructor() {
-        greeting = "Hello, World!";
+        greeting = "Hello, World! ";
     }
     
     function setGreeting(string memory _greeting) public {

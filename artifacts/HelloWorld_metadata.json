@@ -78,11 +78,11 @@
 	},
 	"sources": {
 		"HelloWorld.sol": {
-			"keccak256": "0x2c64ad01bbd2b6ad8400e8dcb0c53cfb296188b05d6eb174c31302b2b373a382",
+			"keccak256": "0xe533360fdd0f699fa19c4fc5b948a351dd63071b3ea92ff637df0854c7c4631d",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://ef9211920ed5dc574855a6c61fbe6681c156e1a3abf393074ec4e5a77deca5ce",
-				"dweb:/ipfs/QmWFnL4pGGMfQv1YP4KHKhSa3gKCvWvcmTE7bz3kRvAKWS"
+				"bzz-raw://24d2970693874287e1e459789fcf277a849fb3656e424244590a82dd187645ce",
+				"dweb:/ipfs/QmZHzXiCAgp3WWvFMMtC2GqHJakJ4mP6TRzhGrg71Gpz1p"
 			]
 		}
 	},
